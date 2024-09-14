@@ -3,7 +3,7 @@
 [▶️ Running](https://github.com/electricduck/booski/wiki/Running)
 
 **⌨️ Commands**<br />
-&nbsp;↳ [Start/Stop/Status](https://github.com/electricduck/booski/wiki/Command:-Start-Stop-Status)<br />
+&nbsp;↳ [Start/Stop/Status](https://github.com/electricduck/booski/wiki/Command:-Start)<br />
 &nbsp;↳ [Usernames](https://github.com/electricduck/booski/wiki/Command:-Usernames)<br />
 
 **🔌 Clients**<br />
