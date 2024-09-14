@@ -1,5 +1,5 @@
-[✨ Getting Started](https://github.com/electricduck/booski/wiki)<br />
-[🔧 Setting Up](https://github.com/electricduck/booski/wiki/Getting-Started)<br />
+[✨ Home](https://github.com/electricduck/booski/wiki)<br />
+[🔧 Configuring](https://github.com/electricduck/booski/wiki/Configuring)<br />
 [▶️ Running](https://github.com/electricduck/booski/wiki/Running)
 
 **⌨️ Commands**<br />
