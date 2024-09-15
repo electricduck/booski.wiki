@@ -8,7 +8,7 @@ _(Todo)_
 
 ### Configuration
 
-To connect to X, this configuration must be placed under `.Clients` in `config.json` _(see [Configuring](https://github.com/electricduck/booski/wiki/Configuring) for more details)_.
+To connect to [X](https://x.com), this configuration must be placed under `.Clients` in `config.json` _(see [Configuring](https://github.com/electricduck/booski/wiki/Configuring) for more details)_.
 
 ```
 "X": {
